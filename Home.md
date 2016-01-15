@@ -57,4 +57,6 @@ Welcome to the 2015fallcpa wiki!
 <a href='http://2015fallhw.github.io/2015fallcpa/user/40423154/'>40423154</a>
 <a href='http://2015fallhw.github.io/2015fallcpa/user/40423155/'>40423155</a>
 
+期末考週缺席:
+
 40423111
